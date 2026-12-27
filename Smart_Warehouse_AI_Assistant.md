@@ -1,9 +1,8 @@
 
 # Smart Warehouse AI Assistant
 ### Building an AI-powered warehouse application with Python, Haystack and Llama 3
-
+import: https://raw.githubusercontent.com/LiaTemplates/mermaid_template/0.1.4/README.md
 **Author:** Sania
-
 **GitHub Repository:**  
 [Smart Warehouse AI Assistant](https://github.com/Sania199/smart-warehouse-ai-assistant)
 
@@ -66,7 +65,7 @@ Which programming language was used to develop this project?
 
 The following diagram illustrates the workflow of the Smart Warehouse AI Assistant.
 
-```mermaid
+```mermaid @mermaid
 flowchart TD
     A["User"] --> B["Python Warehouse Assistant"]
     B --> C["Warehouse Inventory<br/>warehouse.json"]
