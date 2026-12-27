@@ -77,9 +77,9 @@ flowchart TD
     G --> H["Ollama + Llama 3"]
     H --> I["AI Generated Answer"]
     I --> A
-    B --> J["Inventory Management"]
+        B --> J["Inventory Management"]
     J --> C
-    ```
+```
 
 The `.venv` folder is excluded from GitHub using `.gitignore`.
 
