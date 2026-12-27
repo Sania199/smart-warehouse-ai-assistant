@@ -66,20 +66,20 @@ Which programming language was used to develop this project?
 The following diagram illustrates the workflow of the Smart Warehouse AI Assistant.
 
 
-@mermaid(`
-flowchart TD
-    A["User"] --> B["Python Warehouse Assistant"]
-    B --> C["Warehouse Inventory: warehouse.json"]
-    C --> D["Haystack Documents"]
-    D --> E["InMemoryDocumentStore"]
-    E --> F["BM25 Retriever"]
-    F --> G["Relevant Warehouse Information"]
-    G --> H["Ollama + Llama 3"]
-    H --> I["AI Generated Answer"]
-    I --> A
-    B --> J["Inventory Management"]
-    J --> C
-`)
+
+    flowchart TD
+        A["User"] --> B["Python Warehouse Assistant"]
+        B --> C["Warehouse Inventory: warehouse.json"]
+        C --> D["Haystack Documents"]
+        D --> E["InMemoryDocumentStore"]
+        E --> F["BM25 Retriever"]
+        F --> G["Relevant Warehouse Information"]
+        G --> H["Ollama + Llama 3"]
+        H --> I["AI Generated Answer"]
+        I --> A
+        B --> J["Inventory Management"]
+        J --> C
+
 
 
 The `.venv` folder is excluded from GitHub using `.gitignore`.
