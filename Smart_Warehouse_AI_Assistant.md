@@ -62,26 +62,24 @@ Which programming language was used to develop this project?
 
 ---
 
-# 3. Project Structure
+## Project Architecture
 
-The GitHub repository contains Python learning exercises and the main warehouse application.
+The following diagram illustrates the workflow of the Smart Warehouse AI Assistant.
 
-```text
-smart-warehouse-ai-assistant/
-│
-├── warehouse_ai.py
-├── warehouse.json
-├── products.json
-├── README.md
-├── .gitignore
-│
-├── lesson1.py
-├── lesson2.py
-├── ...
-├── lesson59.py
-│
-└── .venv/
-```
+```mermaid
+flowchart TD
+    A["User"] --> B["Python Warehouse Assistant"]
+    B --> C["Warehouse Inventory<br/>warehouse.json"]
+    C --> D["Haystack Documents"]
+    D --> E["InMemoryDocumentStore"]
+    E --> F["BM25 Retriever"]
+    F --> G["Relevant Warehouse Information"]
+    G --> H["Ollama + Llama 3"]
+    H --> I["AI Generated Answer"]
+    I --> A
+    B --> J["Inventory Management"]
+    J --> C
+    
 
 The `.venv` folder is excluded from GitHub using `.gitignore`.
 
