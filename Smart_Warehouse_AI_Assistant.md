@@ -67,9 +67,9 @@ The following diagram illustrates the workflow of the Smart Warehouse AI Assista
 
 
 
-    flowchart TD
+    flowchart TD 
         A["User"] --> B["Python Warehouse Assistant"]
-        B --> C["Warehouse Inventory: warehouse.json"]
+        B --> C["Warehouse Inventory"]
         C --> D["Haystack Documents"]
         D --> E["InMemoryDocumentStore"]
         E --> F["BM25 Retriever"]
