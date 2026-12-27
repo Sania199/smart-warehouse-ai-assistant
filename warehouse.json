@@ -1,0 +1,22 @@
+[
+    {
+        "product": "Laptop",
+        "quantity": 100,
+        "location": "A01"
+    },
+    {
+        "product": "Keyboard",
+        "quantity": 50,
+        "location": "B02"
+    },
+    {
+        "product": "Mouse",
+        "quantity": 40,
+        "location": "C03"
+    },
+    {
+        "product": "Monitor",
+        "quantity": 25,
+        "location": "E01"
+    }
+]

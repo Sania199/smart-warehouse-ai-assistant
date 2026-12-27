@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Laptop",
+        "quantity": 70,
+        "location": "A01"
+    },
+    {
+        "name": "Keyboard",
+        "quantity": 30,
+        "location": "B02"
+    },
+    {
+        "name": "Mouse",
+        "quantity": 40,
+        "location": "c03"
+    },
+    {
+        "name": "Monitor",
+        "quantity": 25,
+        "location": "E01"
+    },
+    {
+        "name": "Camera",
+        "quantity": 15,
+        "location": "f01"
+    },
+    {
+        "name": "Camera",
+        "quantity": 15,
+        "location": "F01"
+    }
+]
